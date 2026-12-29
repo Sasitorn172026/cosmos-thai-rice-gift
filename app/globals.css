@@ -5,6 +5,7 @@
   --color-*: initial;
   --color-cream: #f2ebdd; /* ครีม: พื้นหลังหลัก */
   --color-paper: #faf7ef; /* ครีมอ่อน: พื้นหลังภาพวาด */
+  --color-card: #ffffff; /* ขาว: กระดาษการ์ด */
   --color-husk: #d6bc91; /* สีข้าวเปลือก */
   --color-earth: #aa8c67; /* น้ำตาลธรรมชาติ: เส้นคั่น */
   --color-bark: #6b5236; /* น้ำตาลเข้ม: ข้อความรอง */
@@ -69,6 +70,18 @@
     width: min(100% - 2.5rem, 72rem);
     margin-inline: auto;
   }
+  /* การ์ดในกล่อง ทรงโปสการ์ด */
+  .postcard {
+    background: var(--color-card);
+    box-shadow: 7px 7px 7px rgb(48 48 44 / 0.2);
+  }
+  .postcard-label {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
   /* เนื้อหาครึ่งจอ จัดขอบให้ตรงกับ .wrap */
   .half {
     width: min(100% - 2.5rem, 34rem);

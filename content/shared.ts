@@ -54,6 +54,24 @@ export type Content = {
     rices: string[];
   };
   wrap: { hand?: string; title: string; paragraphs: string[]; alt: string };
+  card: {
+    title: string;
+    intro: string;
+    frontLabel: string;
+    backLabel: string;
+    front: { title: string; paragraphs: string[]; wish: string };
+    back: {
+      heading: string;
+      sub?: string;
+      within: { name: string; size: string; body: string };
+      soap: { name: string; body?: string; rices: { name: string; sub?: string }[] };
+      care: { name: string; size: string; body: string }[];
+      wrapped: string;
+      discover: string;
+      discoverSub?: string;
+      share: string;
+    };
+  };
   faq: { title: string; items: { q: string; a: string }[] };
   closing: { hand?: string; title: string; paragraphs: string[]; order: string; corporate: string };
   contact: {

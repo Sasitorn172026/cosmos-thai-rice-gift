@@ -1,5 +1,7 @@
-import { Fragment, type CSSProperties } from "react";
+import type { CSSProperties } from "react";
 import Image from "next/image";
+import { StoryCard } from "./story-card";
+import { Phrases, Text } from "./text";
 import {
   contact,
   highlightImages,
@@ -8,33 +10,6 @@ import {
   soapColors,
   type Content,
 } from "@/content/shared";
-
-/** แบ่งหัวข้อเป็นวลีด้วย | (ใส่ " |" ถ้าต้องการเว้นวรรค) คำไทยจะได้ไม่ขาดกลางบรรทัด */
-function Phrases({ text }: { text: string }) {
-  if (!text.includes("|")) return text;
-  return text.split("|").map((part) => (
-    <Fragment key={part}>
-      <span className="inline-block">{part.trim()}</span>
-      {part.endsWith(" ") && " "}
-    </Fragment>
-  ));
-}
-
-/** คำที่ต้องอยู่บรรทัดเดียวกันเสมอ */
-const keepTogether =
-  /(Cosmos & Harmony|Khao Thammachad|Chiang Rai|Hom Mali|Herbal-Floral|ข้าวกล้องหอมมะลิ|ข้าวหอมมะลิ|ข้าวไรซ์เบอร์รี่|ข้าวธรรมชาติ|เชียงราย|สายพันธุ์|เจอราเนียม|ลูกจันทน์เทศ|เรียบง่าย|ระบบนิเวศในนา|ระบบนิเวศ|โรงสี|ส่งต่อ|ข้าวก่ำ|ข้าวไทย|ของขวัญ|สารสกัด|น้ำมันธรรมชาติ|ผ้ารองสิ่งของ|ความหลากหลาย|ไปจนถึง|คนสำคัญ|คำขอบคุณ|รูปแบบ|ทำความสะอาด|เยื่อหุ้มเมล็ดข้าว|เพาะปลูก|ดูแลผิว|สิ่งแวดล้อม|องค์กร|คร่าว ๆ|เล็ก ๆ|ใหม่ ๆ|สารต้านอนุมูลอิสระ|ภูมิปัญญา|หล่อเลี้ยง|ปรารถนาดี|ชีวิตประจำวัน|ความชุ่มชื้น)/;
-
-function Text({ children }: { children: string }) {
-  return children.split(keepTogether).map((part, i) =>
-    i % 2 ? (
-      <span key={i} className="whitespace-nowrap">
-        {part}
-      </span>
-    ) : (
-      part
-    ),
-  );
-}
 
 function Heading({ hand, title }: { hand?: string; title: string }) {
   return (
@@ -291,8 +266,19 @@ export function LandingPage({ t }: { t: Content }) {
           </div>
         </section>
 
+        {/* การ์ดในกล่อง */}
+        <section id="card" className="overflow-hidden py-20 lg:py-28">
+          <div className="wrap">
+            <Heading title={t.card.title} />
+            <p className="mt-4 max-w-[42rem] text-lead">
+              <Text>{t.card.intro}</Text>
+            </p>
+            <StoryCard card={t.card} />
+          </div>
+        </section>
+
         {/* คำถามที่พบบ่อย */}
-        <section className="py-20 lg:py-28">
+        <section className="bg-paper py-20 lg:py-28">
           <div className="wrap grid gap-8 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
             <Heading title={t.faq.title} />
             <div className="divide-y divide-husk border-y border-husk">

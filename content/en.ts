@@ -112,6 +112,51 @@ export const en: Content = {
     ],
     alt: "Gift cloth tied in a knot over the red band",
   },
+  card: {
+    title: "The card in the box",
+    intro: "A story and good wishes on the front. On the back, where each thing in the set comes from.",
+    frontLabel: "Front",
+    backLabel: "Back",
+    front: {
+      title: "From a grain of rice, a gift that nourishes life",
+      paragraphs: [
+        "It takes many lives to make one grain of rice: the soil, the water, the sun, and the two hands of the person who grows it.",
+        "Rice is food for the body, wisdom passed down through generations, and a natural ingredient with much to offer the skin.",
+        "This gift brings together Hom Mali brown rice from Khao Thammachad in Chiang Rai and Thai rice skincare from Cosmos & Harmony, to share the goodness of rice through taste, scent, and touch.",
+        "May this small gift carry our good wishes. May each day nourish you in body and heart, may you grow beautifully, and may you find happiness in the simple things around you.",
+      ],
+      wish: "May your life be nourished with love, abundance, and everyday joy.",
+    },
+    back: {
+      heading: "Goodness Inside & Out",
+      sub: "The goodness of rice, for taking care of life inside and out",
+      within: {
+        name: "Hom Mali 105 Brown Rice",
+        size: "500 g",
+        body: "From Khao Thammachad in Chiang Rai, a group of rice people who care about the life of the paddy, the wellbeing of farmers, and the quality of the rice that reaches you.",
+      },
+      soap: {
+        name: "Thai Rice Soap Collection",
+        body: "Soaps made with four Thai rice varieties",
+        rices: [{ name: "Jasmine Rice" }, { name: "Munpu Red Rice" }, { name: "Riceberry" }, { name: "Black Glutinous Rice" }],
+      },
+      care: [
+        {
+          name: "Rice Butter Hand Cream",
+          size: "30 ml",
+          body: "Black glutinous rice hand cream with rice bran wax, rice bran oil, and rice extract, for soft, moisturized hands.",
+        },
+        {
+          name: "Black Glutinous Rice Aromatic Body Oil",
+          size: "100 ml",
+          body: "A body oil scented with essential oils, to make everyday moisturizing a little more enjoyable.",
+        },
+      ],
+      wrapped: "Remember to give your gift cloth a new life. Care can be passed on more than once.",
+      discover: "Discover the stories behind your gift.",
+      share: "Share the goodness. Celebrate life.",
+    },
+  },
   faq: {
     title: "Questions people ask",
     items: [
