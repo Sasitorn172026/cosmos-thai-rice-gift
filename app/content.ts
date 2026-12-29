@@ -16,7 +16,7 @@ export const highlights = [
   {
     title: "ดูแลทั้งภายใน|และภายนอก",
     body: "กินเป็นมื้อด้วยข้าวกล้องหอมมะลิ แล้วดูแลผิวต่อด้วยสบู่ ครีม และน้ำมันจากข้าวไทยหลายสายพันธุ์ ได้รู้จักข้าวทั้งทางรส กลิ่น และสัมผัส",
-    image: "/images/body-oil.webp",
+    image: "/images/body-oil-label.webp",
     alt: "ขวดน้ำมันบำรุงผิวข้าวก่ำบนเมล็ดข้าว",
     tilt: "12deg",
   },
@@ -82,7 +82,7 @@ export const products = [
     english: "Black Glutinous Rice Aromatic Body Oil",
     size: "100 มล.",
     body: "น้ำมันธรรมชาติผสมสารสกัดข้าวก่ำ หอมแนวสมุนไพรกับดอกไม้ จากลาเวนเดอร์ เจอราเนียม และลูกจันทน์เทศ",
-    image: "/images/body-oil.webp",
+    image: "/images/body-oil-label.webp",
     alt: "ฉลากขวดน้ำมันบำรุงผิวข้าวก่ำ วางบนเมล็ดข้าว",
   },
 ];

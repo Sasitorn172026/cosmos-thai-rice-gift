@@ -161,7 +161,8 @@ export default function Home() {
                 className="mt-8 h-auto w-full"
               />
               <div className="mt-8">
-                <p className="font-display text-item"><Thai>{"Thai Rice Gift Set 1 ชุด"}</Thai></p>
+                <p className="font-display text-item">Thai Rice Gift Set</p>
+                <p className="font-display text-title">ชุดละ {price}</p>
                 <p className="mt-1"><Thai>{"ทักไลน์เพื่อสั่งซื้อและเช็กจำนวนที่มี"}</Thai></p>
                 <a href={contact.line} className="btn btn-main mt-5 w-full sm:w-auto">
                   ทักไลน์เลย @cosmosandharmony
