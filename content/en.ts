@@ -117,6 +117,7 @@ export const en: Content = {
     intro: "A story and good wishes on the front. On the back, where each thing in the set comes from.",
     frontLabel: "Front",
     backLabel: "Back",
+    read: "Read the text larger",
     front: {
       title: "From a grain of rice, a gift that nourishes life",
       paragraphs: [

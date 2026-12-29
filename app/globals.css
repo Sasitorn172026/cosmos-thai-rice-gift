@@ -70,10 +70,22 @@
     width: min(100% - 2.5rem, 72rem);
     margin-inline: auto;
   }
-  /* การ์ดในกล่อง ทรงโปสการ์ด */
+  /* การ์ดในกล่อง สัดส่วน 11 x 14.5 ซม. ตัวหนังสือย่อขยายตามความกว้างการ์ด */
+  .postcard-frame {
+    container-type: inline-size;
+  }
   .postcard {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: 11 / 14.5;
+    overflow: hidden;
     background: var(--color-card);
     box-shadow: 7px 7px 7px rgb(48 48 44 / 0.2);
+    font-size: 2.28cqw;
+    line-height: 1.5;
+  }
+  .postcard-back {
+    font-size: 2.42cqw;
   }
   .postcard-label {
     font-family: var(--font-display);
