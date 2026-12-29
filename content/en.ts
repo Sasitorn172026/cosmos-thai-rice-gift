@@ -114,9 +114,7 @@ export const en: Content = {
   },
   card: {
     title: "The card in the box",
-    intro: "A story and good wishes on the front. On the back, where each thing in the set comes from.",
-    frontLabel: "Front",
-    backLabel: "Back",
+    intro: "A small card that tells the story of the rice and of each thing in the set, with good wishes for the person who opens it.",
     read: "Read the text larger",
     front: {
       title: "From a grain of rice, a gift that nourishes life",

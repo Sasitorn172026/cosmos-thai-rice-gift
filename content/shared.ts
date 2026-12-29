@@ -53,8 +53,6 @@ export type Content = {
   card: {
     title: string;
     intro: string;
-    frontLabel: string;
-    backLabel: string;
     read: string;
     front: { title: string; paragraphs: string[]; wish: string };
     back: {

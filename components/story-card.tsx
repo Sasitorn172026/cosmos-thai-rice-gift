@@ -109,13 +109,11 @@ function BackCopy({ back, riceClass }: { back: Card["back"]; riceClass: string }
 }
 
 function Side({
-  label,
   read,
   copy,
   className,
   children,
 }: {
-  label: string;
   read: string;
   copy: React.ReactNode;
   className: string;
@@ -128,8 +126,7 @@ function Side({
       </div>
       <figcaption className="mt-4">
         <details className="group">
-          <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 text-small [&::-webkit-details-marker]:hidden">
-            <span>{label}</span>
+          <summary className="flex min-h-11 cursor-pointer list-none items-center text-small [&::-webkit-details-marker]:hidden">
             <span className="font-semibold underline decoration-earth underline-offset-4 group-open:decoration-ink">{read}</span>
           </summary>
           <div className="mt-2 border-t border-husk pt-5">{copy}</div>
@@ -144,7 +141,7 @@ export function StoryCard({ card }: { card: Card }) {
   const { front, back } = card;
   return (
     <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-2">
-      <Side label={card.frontLabel} read={card.read} copy={<FrontCopy front={front} />} className="p-[2.2em]">
+      <Side read={card.read} copy={<FrontCopy front={front} />} className="p-[2.2em]">
         <div className="relative min-h-0 grow overflow-hidden bg-band text-black">
           <Image
             src="/images/harvest-ink.webp"
@@ -186,7 +183,6 @@ export function StoryCard({ card }: { card: Card }) {
       </Side>
 
       <Side
-        label={card.backLabel}
         read={card.read}
         copy={<BackCopy back={back} riceClass="grid-cols-2" />}
         className="postcard-back px-[2.2em] pt-[1.8em] pb-[1.8em]"
