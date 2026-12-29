@@ -3,11 +3,14 @@
 
 export const contact = {
   line: "https://line.me/R/ti/p/%40cosmosandharmony",
-  tel: "tel:+66651989224",
+  tel: "tel:+66936361692",
   facebook: "https://www.facebook.com/CosmosAndHarmony",
   instagram: "https://www.instagram.com/cosmosandharmony/",
   website: "https://cosmosandharmony.com",
 };
+
+export const phone = "093-636-1692";
+export const price = "1,200 บาท";
 
 export const highlights = [
   {
@@ -80,14 +83,14 @@ export const products = [
     size: "100 มล.",
     body: "น้ำมันธรรมชาติผสมสารสกัดข้าวก่ำ หอมแนวสมุนไพรกับดอกไม้ จากลาเวนเดอร์ เจอราเนียม และลูกจันทน์เทศ",
     image: "/images/body-oil.webp",
-    alt: "ขวดน้ำมันบำรุงผิวสีอำพันวางบนเมล็ดข้าวก่ำ",
+    alt: "ฉลากขวดน้ำมันบำรุงผิวข้าวก่ำ วางบนเมล็ดข้าว",
   },
 ];
 
 export const faqs = [
   {
     q: "สั่งซื้อยังไง และราคาเท่าไหร่",
-    a: "ทักไลน์ @cosmosandharmony แล้วบอกจำนวนชุดที่ต้องการ ทีมงานจะแจ้งราคาและวิธีสั่งซื้อให้ในแชท",
+    a: `ชุดละ ${price} ทักไลน์ @cosmosandharmony แล้วบอกจำนวนชุดที่ต้องการ ทีมงานจะแจ้งวิธีสั่งซื้อให้ในแชท`,
   },
   {
     q: "สั่งเป็นของขวัญองค์กรได้ไหม",

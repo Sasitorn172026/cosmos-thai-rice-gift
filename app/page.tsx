@@ -1,6 +1,6 @@
 import { Fragment, type CSSProperties } from "react";
 import Image from "next/image";
-import { contact, faqs, highlights, products, riceSteps, soapRices } from "./content";
+import { contact, faqs, highlights, phone, price, products, riceSteps, soapRices } from "./content";
 
 /** แบ่งหัวข้อเป็นวลีด้วย | (ใส่ " |" ถ้าต้องการเว้นวรรค) คำไทยจะได้ไม่ขาดกลางบรรทัด */
 function Phrases({ text }: { text: string }) {
@@ -162,7 +162,7 @@ export default function Home() {
               />
               <div className="mt-8">
                 <p className="font-display text-item"><Thai>{"Thai Rice Gift Set 1 ชุด"}</Thai></p>
-                <p className="mt-1"><Thai>{"ทักไลน์เพื่อเช็กราคาและจำนวนที่มี"}</Thai></p>
+                <p className="mt-1"><Thai>{"ทักไลน์เพื่อสั่งซื้อและเช็กจำนวนที่มี"}</Thai></p>
                 <a href={contact.line} className="btn btn-main mt-5 w-full sm:w-auto">
                   ทักไลน์เลย @cosmosandharmony
                 </a>
@@ -252,7 +252,7 @@ export default function Home() {
               </a>
               <dl className="mt-6 divide-y divide-husk">
                 {[
-                  { label: "โทร", text: "065-198-9224", href: contact.tel },
+                  { label: "โทร", text: phone, href: contact.tel },
                   { label: "Facebook", text: "CosmosAndHarmony", href: contact.facebook },
                   { label: "Instagram", text: "CosmosAndHarmony", href: contact.instagram },
                   { label: "เว็บไซต์", text: "CosmosAndHarmony.com", href: contact.website },
@@ -275,7 +275,7 @@ export default function Home() {
                     ทักไลน์
                   </a>
                   <a href={contact.tel} className="btn btn-second px-4">
-                    โทร 065-198-9224
+                    โทร {phone}
                   </a>
                 </div>
               </div>
