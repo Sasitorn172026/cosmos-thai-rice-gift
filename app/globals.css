@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+/* สี ฟอนต์ และขนาดตัวอักษรของทั้งเว็บ แก้ที่นี่ที่เดียว */
+@theme {
+  --color-*: initial;
+  --color-cream: #f2ebdd; /* ครีม: พื้นหลังหลัก */
+  --color-paper: #faf7ef; /* ครีมอ่อน: พื้นหลังภาพวาด */
+  --color-husk: #d6bc91; /* สีข้าวเปลือก */
+  --color-earth: #aa8c67; /* น้ำตาลธรรมชาติ: เส้นคั่น */
+  --color-bark: #6b5236; /* น้ำตาลเข้ม: ข้อความรอง */
+  --color-band: #e64d38; /* แดงอมส้มจากสายคาดกล่อง */
+  --color-ink: #30302c; /* ดำของแบรนด์ */
+
+  --font-display: var(--font-prompt), sans-serif;
+  --font-body: var(--font-plex), sans-serif;
+  --font-hand: var(--font-reenie), cursive;
+
+  --text-small: 0.9375rem;
+  --text-small--line-height: 1.65;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.8;
+  --text-lead: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  --text-lead--line-height: 1.75;
+  --text-item: clamp(1.375rem, 1.25rem + 0.5vw, 1.625rem);
+  --text-item--line-height: 1.45;
+  --text-title: clamp(1.875rem, 1.45rem + 1.8vw, 3rem);
+  --text-title--line-height: 1.35;
+  --text-hero: clamp(2.25rem, 1.5rem + 3.1vw, 4rem);
+  --text-hero--line-height: 1.3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+  }
+  p {
+    text-wrap: pretty;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-cream);
+  }
+}
+
+@layer components {
+  .wrap {
+    width: min(100% - 2.5rem, 72rem);
+    margin-inline: auto;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3.5rem;
+    padding: 0.75rem 1.75rem;
+    border: 2px solid var(--color-ink);
+    border-radius: 4px;
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+    transition:
+      background-color 0.2s,
+      color 0.2s;
+  }
+  .btn-main {
+    background: var(--color-ink);
+    color: var(--color-cream);
+  }
+  .btn-main:hover {
+    background: transparent;
+    color: var(--color-ink);
+  }
+  .btn-second:hover {
+    background: var(--color-ink);
+    color: var(--color-cream);
+  }
+
+  /* กรอบรูปทรงเมล็ดข้าว */
+  .grain {
+    overflow: hidden;
+    border-radius: 50% 50% 50% 50% / 58% 54% 46% 42%;
+    transform: rotate(var(--tilt, 14deg));
+  }
+  .grain > img {
+    transform: rotate(calc(var(--tilt, 14deg) * -1)) scale(1.35);
+  }
+
+  /* สายคาดกล่องที่วิ่งยาวตลอดส่วนหัวของหน้า ขนาดตรงกับสายคาดในรูป */
+  .parcel {
+    position: relative;
+    width: 15rem;
+    margin-inline: auto;
+  }
+  .parcel::before {
+    content: "";
+    position: absolute;
+    left: 34.6%;
+    width: 29.8%;
+    top: -100vh;
+    bottom: 0.5rem;
+    background: var(--color-band);
+    transform-origin: top;
+    animation: unroll 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  @media (min-width: 64rem) {
+    .parcel {
+      width: min(40vw, 33rem);
+    }
+    .parcel::before {
+      bottom: -100vh;
+    }
+  }
+}
+
+@keyframes unroll {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .parcel::before {
+    animation: none;
+  }
+}
