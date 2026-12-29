@@ -8,3 +8,5 @@
 - รูป: `public/images`
 
 รันในเครื่อง: `npm install` แล้ว `npm run dev`
+
+เว็บจริงอยู่บน Vercel และอัปเดตเองทุกครั้งที่มีการ push ขึ้น branch `main`
