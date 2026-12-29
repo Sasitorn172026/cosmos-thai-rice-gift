@@ -12,11 +12,7 @@ export const contact = {
 
 export const priceNumber = "1,200";
 
-export const highlightImages = [
-  { src: "/images/body-oil-label.webp", tilt: "12deg" },
-  { src: "/images/harvest.webp", tilt: "-10deg" },
-  { src: "/images/cloth-knot.webp", tilt: "16deg" },
-];
+export const highlightImages = ["/images/grain-oil.webp", "/images/rice-frame-harvest.webp", "/images/rice-frame-cloth.webp"];
 
 export const riceStepImages = [
   { src: "/images/plowing.webp", width: 659, height: 412 },

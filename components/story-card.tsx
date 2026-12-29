@@ -71,7 +71,7 @@ function BackCopy({ back, riceClass }: { back: Card["back"]; riceClass: string }
           <ul className={`mt-[0.35em] grid gap-x-[0.8em] gap-y-[0.5em] ${riceClass}`}>
             {back.soap.rices.map((rice, i) => (
               <li key={rice.name} className="flex items-center gap-[0.5em]">
-                <span aria-hidden className="grain h-[1.7em] w-[1em] shrink-0" style={{ background: soapColors[i] }} />
+                <span aria-hidden className="grain h-[1.9em] shrink-0" style={{ background: soapColors[i] }} />
                 <span className="text-[0.92em] leading-tight">
                   <span lang="en">{rice.name}</span>
                   {rice.sub && <span className="block">{rice.sub}</span>}

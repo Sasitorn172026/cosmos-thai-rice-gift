@@ -27,7 +27,7 @@ export const en: Content = {
     {
       title: "Nourish inside and out",
       body: "Hom Mali brown rice for the table and skincare made with several Thai rice varieties. A new way to get to know rice, by taste, scent, and touch.",
-      alt: "Black glutinous rice body oil label, on a bed of rice grains",
+      alt: "Bottle of black glutinous rice body oil on a bed of rice grains",
     },
     {
       title: "Goodness from the roots",

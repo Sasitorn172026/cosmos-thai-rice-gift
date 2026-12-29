@@ -138,14 +138,10 @@
     color: var(--color-cream);
   }
 
-  /* กรอบรูปทรงเมล็ดข้าว */
+  /* กรอบรูปทรงเมล็ดข้าว สัดส่วนตามภาพต้นแบบ */
   .grain {
-    overflow: hidden;
-    border-radius: 50% 50% 50% 50% / 58% 54% 46% 42%;
-    transform: rotate(var(--tilt, 14deg));
-  }
-  .grain > img {
-    transform: rotate(calc(var(--tilt, 14deg) * -1)) scale(1.35);
+    aspect-ratio: 378 / 647;
+    mask: url("/images/grain.svg") center / 100% 100% no-repeat;
   }
 
   /* สายคาดกล่องที่วิ่งยาวตลอดส่วนหัวของหน้า ขนาดตรงกับสายคาดในรูป */

@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import Image from "next/image";
 import { StoryCard } from "./story-card";
 import { Phrases, Text } from "./text";
@@ -115,12 +114,9 @@ export function LandingPage({ t }: { t: Content }) {
         <section className="bg-paper py-16 lg:py-24">
           <div className="wrap grid gap-12 md:grid-cols-3 md:gap-10">
             {t.highlights.map((item, i) => (
-              <article key={item.title} className="grid grid-cols-[6.5rem_1fr] items-start gap-6 md:block">
-                <div
-                  className="grain relative ml-2 h-36 w-24 md:mb-10 md:h-60 md:w-40"
-                  style={{ "--tilt": highlightImages[i].tilt } as CSSProperties}
-                >
-                  <Image src={highlightImages[i].src} alt={item.alt} fill sizes="(min-width: 48rem) 400px, 240px" className="object-cover" />
+              <article key={item.title} className="grid grid-cols-[42%_1fr] items-center gap-5 md:block">
+                <div className="grain relative w-full md:mb-8 md:max-w-[17.5rem]">
+                  <Image src={highlightImages[i]} alt={item.alt} fill sizes="(min-width: 48rem) 280px, 42vw" className="object-cover" />
                 </div>
                 <div>
                   <h2 className="text-item">
@@ -239,7 +235,7 @@ export function LandingPage({ t }: { t: Content }) {
                         <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 sm:flex sm:flex-wrap sm:gap-x-6">
                           {t.inside.rices.map((rice, r) => (
                             <li key={rice} className="flex items-center gap-2.5 text-small">
-                              <span aria-hidden className="grain h-6 w-3.5 shrink-0" style={{ background: soapColors[r] }} />
+                              <span aria-hidden className="grain h-7 shrink-0" style={{ background: soapColors[r] }} />
                               {rice}
                             </li>
                           ))}
