@@ -10,11 +10,14 @@
   --color-bark: #6b5236; /* น้ำตาลเข้ม: ข้อความรอง */
   --color-band: #e64d38; /* แดงอมส้มจากสายคาดกล่อง */
   --color-ink: #30302c; /* ดำของแบรนด์ */
+  --color-black: #141412; /* ดำเข้ม: ข้อความบนพื้นแดง */
 
   --font-display: var(--font-prompt), sans-serif;
   --font-body: var(--font-plex), sans-serif;
   --font-hand: var(--font-reenie), cursive;
 
+  --text-hand: clamp(1.875rem, 1.6rem + 1vw, 2.5rem);
+  --text-hand--line-height: 1;
   --text-small: 0.9375rem;
   --text-small--line-height: 1.65;
   --text-base: 1.0625rem;
@@ -49,6 +52,7 @@
   h3 {
     font-family: var(--font-display);
     font-weight: 400;
+    text-wrap: balance;
   }
   :focus-visible {
     outline: 3px solid currentColor;
@@ -65,7 +69,22 @@
     width: min(100% - 2.5rem, 72rem);
     margin-inline: auto;
   }
+  /* เนื้อหาครึ่งจอ จัดขอบให้ตรงกับ .wrap */
+  .half {
+    width: min(100% - 2.5rem, 34rem);
+    margin-inline: auto;
+  }
+  @media (min-width: 64rem) {
+    .half {
+      width: auto;
+      margin-inline: max(1.25rem, 50vw - 36rem) 4rem;
+    }
+    .half-right {
+      margin-inline: 4rem max(1.25rem, 50vw - 36rem);
+    }
+  }
   .btn {
+    overflow-wrap: anywhere;
     display: inline-flex;
     align-items: center;
     justify-content: center;

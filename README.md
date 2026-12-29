@@ -2,8 +2,8 @@
 
 เว็บหน้าเดียวสำหรับชุดของขวัญ Thai Rice Gift Set (Next.js + TypeScript + Tailwind)
 
-- ข้อความและช่องทางติดต่อ: `app/content.ts`
-- โครงหน้า: `app/page.tsx`
+- ข้อความและช่องทางติดต่อ: `content/th.ts` (ไทย), `content/en.ts` (อังกฤษ), `content/shared.ts` (ราคา เบอร์โทร ลิงก์ รูป)
+- โครงหน้า: `components/landing-page.tsx`
 - สี ฟอนต์ ขนาดตัวอักษร: `app/globals.css`
 - รูป: `public/images`
 
