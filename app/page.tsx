@@ -153,7 +153,7 @@ export default function Home() {
                 <Phrases text="เปิดกล่องมา|เจออะไรบ้าง" />
               </h2>
               <Image
-                src="/images/gift-open.webp"
+                src="/images/gift-box.webp"
                 alt="กล่อง Thai Rice Gift Set เปิดให้เห็นข้าวกล้อง สบู่ ครีมบำรุงมือ และน้ำมันบำรุงผิว"
                 width={1063}
                 height={1051}
