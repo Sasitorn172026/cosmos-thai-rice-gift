@@ -343,7 +343,7 @@ export function LandingPage({ t }: { t: Content }) {
                   { label: "Instagram", text: "CosmosAndHarmony", href: contact.instagram },
                   { label: t.contact.website, text: "CosmosAndHarmony.com", href: contact.website },
                 ].map((row) => (
-                  <div key={row.label} className="flex items-baseline justify-between gap-4">
+                  <div key={row.label} className="flex flex-wrap items-baseline justify-between gap-x-4">
                     <dt className="text-small text-bark">{row.label}</dt>
                     <dd>
                       <a href={row.href} className="inline-block py-3 underline decoration-earth underline-offset-4 hover:decoration-ink">
